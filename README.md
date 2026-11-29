@@ -8,6 +8,7 @@ Rate to Zero Works Best for LLMs](https://arxiv.org/abs/2502.15938)
 * 2026-11-20 Mikołaj Tomaszewicz: [Why Language Models Hallucinate](https://arxiv.org/abs/2509.04664)
 * 2026-11-27 Hubert Krupniewski: [Round and Round We Go! What Makes Rotary Positional Encodings Useful?](https://arxiv.org/abs/2410.06205), Albert Sobczak: [KV Cache Transform Coding for Compact Storage in LLM Inference](https://arxiv.org/abs/2511.01815)
 * 2026-12-04 Jacek Kajdan: [Pre-training under Infinite Compute](https://arxiv.org/abs/2509.14786)
+* 2026-12-11 Bartosz Szachniewicz: [How muon works](https://kellerjordan.github.io/posts/muon/), [Deriving Muon](https://jeremybernste.in/writing/deriving-muon)
 * 2027-01-08 Mateusz Boryczka: [Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?](https://arxiv.org/abs/2504.13837)
 
 ## Plan spotkań 2025/2026
